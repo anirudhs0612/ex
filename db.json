@@ -1,0 +1,16 @@
+{
+  "accounts": [],
+  "transactions": [
+    {
+      "id": "2ea9",
+      "amount": 1500
+    },
+    {
+      "id": "d678",
+      "type": "debit",
+      "amount": 200,
+      "accountId": 1,
+      "description": "Snacks purchase"
+    }
+  ]
+}
